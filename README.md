@@ -25,8 +25,8 @@ The current development environment uses CUDA Toolkit 12.4, GCC/G++ 11.4, and an
 ## Build
 
 ```bash
-git clone https://github.com/IamwhatIamSY/orionFlow.git
-cd orionFlow
+git clone https://github.com/IamwhatIamSY/OrionFlow.git
+cd OrionFlow
 make all GPU_ARCH=sm_70
 ```
 
